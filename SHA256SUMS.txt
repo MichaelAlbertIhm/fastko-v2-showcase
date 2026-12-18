@@ -1,0 +1,16 @@
+# .br = local Brotli q11 reference, hosting may serve raw bytes
+fc23b9d3122bfe51fa838256e61adf0a90c9c6e6be1c73a1e92982d6281bbd32  assets/nlp.wasm
+2f5387d62c145c731e0a35f37936dabfb15d2430400c913c5da605e5e21f36c1  assets/nlp.wasm.br
+# nlp.wasm raw 441573 B / br 128281 B
+66af282f33fe14261ca6494611c71c1fe5e2467cf9d76e543e8d0bc5fa9ae0a5  assets/open-ccbysa4.fkv2
+d6fc50875461961c14192bd613735a27db9e887395689b17454fb4117f569819  assets/open-ccbysa4.fkv2.br
+# open-ccbysa4.fkv2 raw 2107432 B / br 464996 B
+4c93f6748b2be34a6fc320ea5769ca8a8c6951f09da1226ddecbf449bee64be9  assets/open-ner.fkn1
+31f7ce0d5ed87e1be11263aea083014c26e9d14ef1f10c7081da3a05156cdcee  assets/open-ner.fkn1.br
+# open-ner.fkn1 raw 3651290 B / br 2108902 B
+6c8732aeb40bef10a2e6bdb0f23f2fa7d86de8b6636ddf603eabdda5e039c4cd  assets/open-dep.fkd1
+960835dce937ca6915dfbc59f61aa0a171897e85779dad17286946553b4014e4  assets/open-dep.fkd1.br
+# open-dep.fkd1 raw 4587568 B / br 1094384 B
+0375fadee1fabd38c2e144e11da73424c80b9afa326923055841c4905ed7cd05  assets/search.fkv2
+e3adb54403c905532e8c2ca06b955cb6e290118a3801927ac8fa8615febbf83d  assets/search.fkv2.br
+# search.fkv2 raw 181568 B / br 1863 B

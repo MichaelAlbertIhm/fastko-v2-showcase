@@ -1,0 +1,511 @@
+{
+  "sources": {
+    "9": {
+      "report": "fastko-v2/docs/PHASE9-VERIFICATION.md",
+      "sha256": "d3bfc252bc9d5e938f5f62b229b0c876f91eca04b01db8c9ef2fabb562cd4975"
+    },
+    "2B": {
+      "report": "fastko-v2/docs/PHASE2B-VERIFICATION.md",
+      "sha256": "03a1199b401b468a345e77ef611b262eedae2862223f83e690e05a0ec2219bdb"
+    },
+    "4A": {
+      "report": "fastko-v2/docs/PHASE4A-VERIFICATION.md",
+      "sha256": "659547dfd5272bd4eed26c05ba0997ec3852d25480d74c7da111fe6ae83a4adc"
+    },
+    "5A": {
+      "report": "fastko-v2/docs/PHASE5A-VERIFICATION.md",
+      "sha256": "9611381a17b406c1039950e650fd32021a2b028be6fcce663aeba723f1478e61"
+    },
+    "6A": {
+      "report": "fastko-v2/docs/PHASE6A-VERIFICATION.md",
+      "sha256": "41f3f6ba4298f9b901c43a557091f8e5553394b1248ffb2392e91d99ece749ac"
+    },
+    "8A": {
+      "report": "fastko-v2/docs/PHASE8A-VERIFICATION.md",
+      "sha256": "56939d8b4f732019d6ae2f1a21e6f1bb8c1290aa0237ce9fc4e8530fcc97fb8e"
+    },
+    "11A": {
+      "report": "fastko-v2/docs/PHASE11A-VERIFICATION.md",
+      "sha256": "9baedb5aab3cf0d542355f1341a2c62b7e3bb826c40ca4d04e2d8612f7ff92a3"
+    },
+    "stress": {
+      "report": "fastko-v2-stress/REPORT.md",
+      "sha256": "de06f120533c8fbda6a6cb6f9174d9418d904a3fc4c0bf71075952e012cc812a"
+    },
+    "eval-new": {
+      "report": "fastko-v2-eval-new/REPORT.md",
+      "sha256": "1b15913187220e878591bc411a9d79f4c4447ed9e3c4785550aa7c4b3ce971ce"
+    },
+    "person": {
+      "report": "fastko-v2-person/REPORT.md",
+      "sha256": "58c62f8b223190231abc7a81c5273176b01750e1c4070569e05b09417b67ae60"
+    },
+    "semantic": {
+      "report": "fastko-v2-semantic/REPORT.md",
+      "sha256": "3006b9298468f6e83f2e59700ec613596dbed3563c4875c047a5671271aeee3d"
+    },
+    "space": {
+      "report": "fastko-v2-space/REPORT.md",
+      "sha256": "a322d3f91539bc9d76865c9ef1eb973d49ef51098dd735b85bf8444d0902c1dd"
+    },
+    "dist": {
+      "report": "fastko-v2-dist/REPORT.md",
+      "sha256": "6b710db1e5dfd9571833b147131b401902fcc6615acb46a4455b4b411e517cff"
+    },
+    "open-dict": {
+      "report": "fastko-v2-open-dict/REPORT.md",
+      "sha256": "2239d88493ee007ec38bd3de33e5a7cc059aad9dd9ff28d70e116826b189792c"
+    },
+    "hon": {
+      "report": "fastko-v2-archive/reports/phase4c-honcheon/PHASE4C-HONCHEON-REPORT.md",
+      "sha256": "64c849f284c820c87a912176660fb85ce4863c327aac413b08c51e8e99295c75"
+    },
+    "ss": {
+      "report": "fastko-v2-archive/reports/phase6b-ss2/PHASE6B-SS2-REPORT.md",
+      "sha256": "0c57f5cb70ac1a4cf1ce4d55589cbc8bfb5aa84918357e8f7d6a5ba1d7cfee8b"
+    }
+  },
+  "provenance": {
+    "cold": {
+      "4A": [
+        7,
+        34
+      ]
+    },
+    "arena": {
+      "2B": "15-22,32-39,75-82,88 · Windows R1 strict mmap where applicable, final RSS, consumed diagnostics",
+      "open-dict": "58-62 · dictionary Br MB only"
+    },
+    "scaling": {
+      "6A": "26-43 · threads, median MB/s, maximum Peak WS MiB",
+      "stress": "377-380 · separate run, Owned only"
+    },
+    "corpora": {
+      "stress": "35-54 · 1T Full 32K Owned, Packed, Lindera Owned MB/s"
+    },
+    "stress": {
+      "stress": "104-115, 27-29",
+      "6A": "39-43",
+      "5A": "23-29 · MIRACL packed off MB/s"
+    },
+    "ss2": {
+      "ss": "9,17,19,49-50 · 6B 4T, BMX recall, median BM25 mean reopen"
+    },
+    "hon": {
+      "hon": "14,17,32,38,49 · 4C PDF, p95 block visits reduction"
+    },
+    "ir": {
+      "eval-new": "67-70,105-108,143-146,181-184,219-222 · BM25 Full+Whole / Lindera / 2-gram nDCG@10",
+      "semantic": "38,53 · BM25 union minmax"
+    },
+    "nlp": {
+      "8A": "29-37,43-48 · Full",
+      "person": "16-21,74-85",
+      "11A": "27-32 · supplied entities, synthetic homonyms",
+      "space": "13-15,51-52",
+      "semantic": "11-16,115-117",
+      "dist": "5,118"
+    },
+    "models": {
+      "open-dict": "58-73,79-87 · raw MB / Br MB / NER F1 / DP UAS / LAS / Kaist sentences per second"
+    },
+    "platform": {
+      "dist": "5,11-13,65,73,79,88-97"
+    },
+    "limits": {
+      "2B": "75,88",
+      "9": "139-144 · Full KLUE-NLI",
+      "eval-new": "330-336 · Full+Whole max score",
+      "open-dict": "89-93"
+    }
+  },
+  "missing": "null = 동일 조건 측정 없음",
+  "cold": 0.06585,
+  "arena": [
+    [
+      "Fastko Full",
+      34424.0,
+      275.518,
+      55.355,
+      9.721,
+      1394.0
+    ],
+    [
+      "Fastko Compact-v2",
+      37309.0,
+      66.269,
+      22.625,
+      2.479,
+      1323.0
+    ],
+    [
+      "Fastko Open",
+      null,
+      null,
+      null,
+      0.465,
+      null
+    ],
+    [
+      "Lindera 6.2.0",
+      32377.0,
+      76.227,
+      82.043,
+      null,
+      822.0
+    ],
+    [
+      "Garu 0.12.1",
+      425.0,
+      33.378,
+      33.207,
+      null,
+      1439.0
+    ],
+    [
+      "Seed v5.2",
+      21746.0,
+      23.861,
+      40.633,
+      null,
+      1393.0
+    ]
+  ],
+  "scaling": {
+    "Owned": {
+      "Full Frozen": [
+        [
+          1.0,
+          9.05,
+          175.1
+        ],
+        [
+          4.0,
+          33.72,
+          177.2
+        ],
+        [
+          8.0,
+          59.22,
+          181.5
+        ],
+        [
+          12.0,
+          67.44,
+          189.0
+        ]
+      ],
+      "Full Off": [
+        [
+          1.0,
+          7.77,
+          169.9
+        ],
+        [
+          4.0,
+          28.33,
+          169.6
+        ],
+        [
+          8.0,
+          51.61,
+          175.9
+        ],
+        [
+          12.0,
+          57.34,
+          183.0
+        ]
+      ],
+      "Compact Frozen": [
+        [
+          1.0,
+          9.9,
+          142.4
+        ],
+        [
+          4.0,
+          35.82,
+          144.7
+        ],
+        [
+          8.0,
+          64.39,
+          150.5
+        ],
+        [
+          12.0,
+          72.42,
+          158.1
+        ]
+      ],
+      "Lindera 5B": [
+        [
+          1.0,
+          4.12,
+          204.3
+        ],
+        [
+          4.0,
+          22.61,
+          217.3
+        ],
+        [
+          8.0,
+          28.58,
+          234.5
+        ],
+        [
+          12.0,
+          36.75,
+          250.1
+        ]
+      ]
+    },
+    "Packed": {
+      "Full Frozen": [
+        [
+          1.0,
+          10.77,
+          172.4
+        ],
+        [
+          4.0,
+          33.99,
+          173.0
+        ],
+        [
+          8.0,
+          50.81,
+          177.6
+        ],
+        [
+          12.0,
+          81.27,
+          181.7
+        ]
+      ],
+      "Full Off": [
+        [
+          1.0,
+          9.08,
+          166.4
+        ],
+        [
+          4.0,
+          33.16,
+          167.7
+        ],
+        [
+          8.0,
+          59.83,
+          172.0
+        ],
+        [
+          12.0,
+          66.08,
+          174.6
+        ]
+      ],
+      "Compact Frozen": [
+        [
+          1.0,
+          12.18,
+          139.0
+        ],
+        [
+          4.0,
+          46.24,
+          142.3
+        ],
+        [
+          8.0,
+          81.58,
+          145.4
+        ],
+        [
+          12.0,
+          91.85,
+          149.7
+        ]
+      ]
+    }
+  },
+  "corpora": [
+    [
+      "MIRACL",
+      7.52,
+      8.16,
+      4.18
+    ],
+    [
+      "PDF 블록",
+      8.43,
+      15.38,
+      6.09
+    ],
+    [
+      "PDF 페이지",
+      8.12,
+      10.49,
+      5.52
+    ],
+    [
+      "Tatoeba",
+      3.76,
+      4.27,
+      3.51
+    ],
+    [
+      "FiQA",
+      16.74,
+      27.51,
+      12.26
+    ],
+    [
+      "5a 고유 어절",
+      7.95,
+      12.34,
+      8.82
+    ],
+    [
+      "5b 무공백",
+      2.52,
+      2.75,
+      48.64
+    ],
+    [
+      "5c 혼합 장문",
+      7.81,
+      12.54,
+      7.09
+    ]
+  ],
+  "stress": {
+    "mb": 604.3622,
+    "slice": 200000.0,
+    "packedRegression": 15.08,
+    "baseline5A": 6.335
+  },
+  "ss2": {
+    "passages": 1486752.0,
+    "bm25": 0.45113,
+    "bmx": 0.45386,
+    "recall": 0.84311,
+    "build": 45.013,
+    "korean": 64.665,
+    "reopen": 0.862
+  },
+  "hon": {
+    "pages": 10840.0,
+    "ndcg": 0.52072,
+    "recall": 0.89539,
+    "p95": 0.4324,
+    "p99": 0.5526,
+    "visits": 9.09,
+    "brand": 0.0,
+    "brandTotal": 300.0,
+    "build": 1.37823
+  },
+  "ir": [
+    [
+      "KLUE-MRC",
+      0.9108,
+      0.9019,
+      0.8972,
+      null
+    ],
+    [
+      "KorQuAD",
+      0.9563,
+      0.9535,
+      0.9465,
+      null
+    ],
+    [
+      "Mr.TyDi dev",
+      0.3212,
+      0.306,
+      0.2438,
+      null
+    ],
+    [
+      "Mr.TyDi test",
+      0.2846,
+      0.277,
+      0.2442,
+      null
+    ],
+    [
+      "Ko-StrategyQA",
+      0.6185,
+      0.6108,
+      0.5628,
+      0.6342
+    ]
+  ],
+  "nlp": {
+    "ner": 82.631692,
+    "uas": 88.989154,
+    "las": 86.477596,
+    "re": 47.38,
+    "before": 104.0,
+    "bTotal": 361.0,
+    "after": 0.0,
+    "aTotal": 232.0,
+    "space": 93.63,
+    "glued": 71.18,
+    "restored": 80.2,
+    "semantic": 5.6,
+    "sts": 0.63042,
+    "ocr": 649.0,
+    "damaged": 0.0,
+    "changed": 48.9
+  },
+  "models": [
+    [
+      "Open",
+      2.107,
+      0.465,
+      78.5677,
+      88.2424,
+      85.4685,
+      132894.0
+    ],
+    [
+      "Compact-v2",
+      11.011,
+      2.479,
+      81.462,
+      87.9045,
+      85.224,
+      63376.0
+    ],
+    [
+      "Full",
+      44.415,
+      9.721,
+      82.6317,
+      88.9892,
+      86.4776,
+      72572.0
+    ]
+  ],
+  "platform": {
+    "checks": 49.0,
+    "wheel": 20106.93,
+    "calls": 50000.0,
+    "win": 36.0,
+    "linux": 0.0,
+    "hashes": 6
+  },
+  "limits": {
+    "gsd": 535.0,
+    "total": 544.0,
+    "recall": 8.5,
+    "priorF1": 15.7,
+    "auroc": 0.5779,
+    "missingOpen": 39.27,
+    "missingFull": 72.43
+  }
+}

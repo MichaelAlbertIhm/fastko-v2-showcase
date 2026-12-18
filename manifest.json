@@ -1,0 +1,49 @@
+{
+  "compression": "Brotli q11",
+  "files": {
+    "nlp.wasm": {
+      "path": "assets/nlp.wasm",
+      "raw": 441573,
+      "br": 128281,
+      "sha256": "fc23b9d3122bfe51fa838256e61adf0a90c9c6e6be1c73a1e92982d6281bbd32",
+      "brSha256": "2f5387d62c145c731e0a35f37936dabfb15d2430400c913c5da605e5e21f36c1",
+      "origin": "3bfb47c + public NLP loader"
+    },
+    "open-ccbysa4.fkv2": {
+      "path": "assets/open-ccbysa4.fkv2",
+      "raw": 2107432,
+      "br": 464996,
+      "sha256": "66af282f33fe14261ca6494611c71c1fe5e2467cf9d76e543e8d0bc5fa9ae0a5",
+      "brSha256": "d6fc50875461961c14192bd613735a27db9e887395689b17454fb4117f569819",
+      "origin": "CC BY-SA 4.0 · Phase 11B"
+    },
+    "open-ner.fkn1": {
+      "path": "assets/open-ner.fkn1",
+      "raw": 3651290,
+      "br": 2108902,
+      "sha256": "4c93f6748b2be34a6fc320ea5769ca8a8c6951f09da1226ddecbf449bee64be9",
+      "brSha256": "31f7ce0d5ed87e1be11263aea083014c26e9d14ef1f10c7081da3a05156cdcee",
+      "origin": "CC BY-SA 4.0 · Phase 11B"
+    },
+    "open-dep.fkd1": {
+      "path": "assets/open-dep.fkd1",
+      "raw": 4587568,
+      "br": 1094384,
+      "sha256": "6c8732aeb40bef10a2e6bdb0f23f2fa7d86de8b6636ddf603eabdda5e039c4cd",
+      "brSha256": "960835dce937ca6915dfbc59f61aa0a171897e85779dad17286946553b4014e4",
+      "origin": "CC BY-SA 4.0 · Phase 11B"
+    },
+    "search.fkv2": {
+      "path": "assets/search.fkv2",
+      "raw": 181568,
+      "br": 1863,
+      "sha256": "0375fadee1fabd38c2e144e11da73424c80b9afa326923055841c4905ed7cd05",
+      "brSha256": "e3adb54403c905532e8c2ca06b955cb6e290118a3801927ac8fa8615febbf83d",
+      "origin": "synthetic showcase"
+    }
+  },
+  "total": {
+    "raw": 10969431,
+    "br": 3798426
+  }
+}
