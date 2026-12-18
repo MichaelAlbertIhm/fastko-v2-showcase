@@ -1,4 +1,4 @@
-import {createFastko} from './fastko.mjs';
+import {createFastko} from './fastko.2e40f837b69b.mjs';
 export const modes=['morph','search','ner','dep'];
 export const examples=[
  [['기차 여행','서울에서 기차를 탔다.'],['동사 활용','아이들이 학교에서 책을 읽었다.'],['형용사','오늘은 날씨가 좋다.'],['한영 혼합','Fastko v2로 한국어와 English를 분석합니다.'],['이모지','😀 서울에서 기차를 탔다.']],

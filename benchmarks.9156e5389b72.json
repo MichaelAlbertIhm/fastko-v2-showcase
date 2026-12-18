@@ -1,0 +1,2075 @@
+{
+  "sources": {
+    "9": {
+      "report": "fastko-v2/docs/PHASE9-VERIFICATION.md",
+      "sha256": "d3bfc252bc9d5e938f5f62b229b0c876f91eca04b01db8c9ef2fabb562cd4975"
+    },
+    "2B": {
+      "report": "fastko-v2/docs/PHASE2B-VERIFICATION.md",
+      "sha256": "03a1199b401b468a345e77ef611b262eedae2862223f83e690e05a0ec2219bdb"
+    },
+    "4A": {
+      "report": "fastko-v2/docs/PHASE4A-VERIFICATION.md",
+      "sha256": "659547dfd5272bd4eed26c05ba0997ec3852d25480d74c7da111fe6ae83a4adc"
+    },
+    "5A": {
+      "report": "fastko-v2/docs/PHASE5A-VERIFICATION.md",
+      "sha256": "9611381a17b406c1039950e650fd32021a2b028be6fcce663aeba723f1478e61"
+    },
+    "6A": {
+      "report": "fastko-v2/docs/PHASE6A-VERIFICATION.md",
+      "sha256": "41f3f6ba4298f9b901c43a557091f8e5553394b1248ffb2392e91d99ece749ac"
+    },
+    "8A": {
+      "report": "fastko-v2/docs/PHASE8A-VERIFICATION.md",
+      "sha256": "56939d8b4f732019d6ae2f1a21e6f1bb8c1290aa0237ce9fc4e8530fcc97fb8e"
+    },
+    "11A": {
+      "report": "fastko-v2/docs/PHASE11A-VERIFICATION.md",
+      "sha256": "9baedb5aab3cf0d542355f1341a2c62b7e3bb826c40ca4d04e2d8612f7ff92a3"
+    },
+    "stress": {
+      "report": "fastko-v2-stress/REPORT.md",
+      "sha256": "de06f120533c8fbda6a6cb6f9174d9418d904a3fc4c0bf71075952e012cc812a"
+    },
+    "eval-new": {
+      "report": "fastko-v2-eval-new/REPORT.md",
+      "sha256": "1b15913187220e878591bc411a9d79f4c4447ed9e3c4785550aa7c4b3ce971ce"
+    },
+    "person": {
+      "report": "fastko-v2-person/REPORT.md",
+      "sha256": "58c62f8b223190231abc7a81c5273176b01750e1c4070569e05b09417b67ae60"
+    },
+    "semantic": {
+      "report": "fastko-v2-semantic/REPORT.md",
+      "sha256": "3006b9298468f6e83f2e59700ec613596dbed3563c4875c047a5671271aeee3d"
+    },
+    "space": {
+      "report": "fastko-v2-space/REPORT.md",
+      "sha256": "a322d3f91539bc9d76865c9ef1eb973d49ef51098dd735b85bf8444d0902c1dd"
+    },
+    "dist": {
+      "report": "fastko-v2-dist/REPORT.md",
+      "sha256": "6b710db1e5dfd9571833b147131b401902fcc6615acb46a4455b4b411e517cff"
+    },
+    "open-dict": {
+      "report": "fastko-v2-open-dict/REPORT.md",
+      "sha256": "2239d88493ee007ec38bd3de33e5a7cc059aad9dd9ff28d70e116826b189792c"
+    },
+    "hon": {
+      "report": "fastko-v2-archive/reports/phase4c-honcheon/PHASE4C-HONCHEON-REPORT.md",
+      "sha256": "64c849f284c820c87a912176660fb85ce4863c327aac413b08c51e8e99295c75"
+    },
+    "ss": {
+      "report": "fastko-v2-archive/reports/phase6b-ss2/PHASE6B-SS2-REPORT.md",
+      "sha256": "0c57f5cb70ac1a4cf1ce4d55589cbc8bfb5aa84918357e8f7d6a5ba1d7cfee8b"
+    },
+    "13": {
+      "report": "fastko-v2-arena-bench/REPORT.md",
+      "sha256": "9219418bfc1352983d0130cafd89ed8f78bbc857ee256b0bb7166c2ef0c40226"
+    },
+    "13-data": {
+      "report": "fastko-v2-arena-bench/result.json",
+      "sha256": "e9df3aa1ede3ab0937462ed26e344deefef9e572cea013bde262c90dc2728bbc"
+    },
+    "14": {
+      "report": "fastko-v2-arena-bench/phase14-REPORT.md",
+      "sha256": "524240d9e9c64f06676839ce00f065cce6f8e611ea339d3b9bcc749d5030253b"
+    },
+    "14-data": {
+      "report": "fastko-v2-arena-bench/phase14-result.json",
+      "sha256": "8926d10f0b1d27b78060a9a4307ca5a76a1be8a456d826dfeefa83eaad7fc029"
+    }
+  },
+  "provenance": {
+    "cold": {
+      "4A": [
+        7,
+        34
+      ]
+    },
+    "arena": {
+      "13": "Windows x64 · CPU 12 · strict · 10 warmups · one pass · nearest rank · model MB",
+      "13-data": "engines + klue · aggregate values only",
+      "2B": "Lindera / Garu R1 · three process medians · identical SHA-256",
+      "14": "UD-Kaist test / KLUE-DP validation · LCS F1, mean of both coarse scores · lg 3.8.0"
+    },
+    "scaling": {
+      "6A": "7–50 · threads, median MB/s, peak WS MiB, build and warmup"
+    },
+    "corpora": {
+      "stress": "35-54 · 1T Full 32K Owned, Packed, Lindera Owned MB/s"
+    },
+    "stress": {
+      "stress": "104-115, 27-29",
+      "6A": "39-43",
+      "5A": "23-29 · MIRACL packed off MB/s"
+    },
+    "ss2": {
+      "ss": "9,17,19,49-50 · 6B 4T, BMX recall, median BM25 mean reopen"
+    },
+    "hon": {
+      "hon": "14,17,32,38,49 · 4C PDF, p95 block visits reduction"
+    },
+    "nlp": {
+      "8A": "29-37,43-48 · Full",
+      "person": "16-21,74-85",
+      "11A": "27-32 · supplied entities, synthetic homonyms",
+      "space": "13-15,51-52",
+      "semantic": "11-16,115-117 · 38 Ko-StrategyQA",
+      "dist": "5,118"
+    },
+    "models": {
+      "open-dict": "58-73,79-87 · raw MB / Br MB / NER F1 / DP UAS / LAS / Kaist sentences per second"
+    },
+    "platform": {
+      "dist": "5,11-13,65,73,79,88-97"
+    },
+    "limits": {
+      "2B": "75,88",
+      "9": "139-144 · Full KLUE-NLI",
+      "eval-new": "330-336 · Full+Whole max score",
+      "open-dict": "89-93"
+    },
+    "search": {
+      "14-data": "ir.rows · Fastko minus competitor, CI = [-upper,-lower] · three-corpus macro quality mean, pooled docs/s"
+    },
+    "upper": {
+      "14-data": "NER micro F1, DP with gold words, spacing boundaries and projected NER · p95 µs, process RSS MiB, model MB"
+    },
+    "startup": {
+      "13": "fk_rs and fk_rs_trusted · load/first ms",
+      "13-data": "engines",
+      "4A": "7,15,34 · separate medians of six processes, ms"
+    },
+    "forest": {
+      "14": "BM25 · paired bootstrap 10,000 draws · individual intervals",
+      "14-data": "ir.rows ranked by nDCG@10, Fastko minus runner-up"
+    },
+    "spacing": {
+      "14": "146–203 · 실험용 Python 바인딩 (ctypes) / Rust / Kiwi.space() · docs/s, RSS MiB, p95 µs, F1 %",
+      "14-data": "upper.space_dp, space_nsmc, space_ner (recovery.f1)"
+    },
+    "baseline": {
+      "commit": "0642f04ba8c2e54deba753eecc53d68297af7aad",
+      "sha256": "e3f426a5c10cfe077a5ab55c878c9c1ef4ea02c02a1f582225d0e7ca1d01ab49",
+      "scope": "Prior public aggregates and their existing source digests retained"
+    }
+  },
+  "missing": "null = 동일 조건 측정 없음",
+  "arena": {
+    "rows": {
+      "fk_rs": {
+        "id": "fk_rs",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "docs": 35665.46502392952,
+        "p95": 102.3,
+        "p50": 11.5,
+        "load": 283.0728,
+        "first": 0.1209,
+        "rss": 48.1328125,
+        "peak": 64.48046875,
+        "mb": 44.414512,
+        "completed": 1208,
+        "runtime": "Rust",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 86.99213486114903,
+        "udCoarse": 82.40340323589251,
+        "udFine": 79.19569487136579,
+        "klue": 87.66820960528115,
+        "klueCoarse": 84.61944102654245,
+        "klueFine": 79.32657565281927,
+        "coarse": 83.51142213121747
+      },
+      "fk_py": {
+        "id": "fk_py",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "docs": 16558.401949724415,
+        "p95": 202.3,
+        "p50": 26.6,
+        "load": 292.1766,
+        "first": 0.1697,
+        "rss": 66.1484375,
+        "peak": 81.40234375,
+        "mb": 44.414512,
+        "completed": 1208,
+        "runtime": "Python · Rust",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 86.99213486114903,
+        "udCoarse": 82.40340323589251,
+        "udFine": 79.19569487136579,
+        "klue": 87.66820960528115,
+        "klueCoarse": 84.61944102654245,
+        "klueFine": 79.32657565281927,
+        "coarse": 83.51142213121747
+      },
+      "lindera": {
+        "id": "lindera",
+        "name": "Lindera 6.2.0",
+        "short": "Lindera 6.2.0",
+        "docs": 32376.649788640512,
+        "p95": 118.1,
+        "p50": 13.2,
+        "load": 76.2272,
+        "first": 0.6133,
+        "rss": 82.04296875,
+        "peak": 98.078125,
+        "mb": 85.610469,
+        "completed": 1208,
+        "runtime": "Rust",
+        "batch_docs": null,
+        "source": "Phase 2B R1",
+        "ud": 86.09538853056031,
+        "udCoarse": 81.17063753235927,
+        "udFine": 76.37049712605854,
+        "klue": 85.59719423345217,
+        "klueCoarse": 81.98147574019532,
+        "klueFine": 75.46116881103706,
+        "coarse": 81.57605663627729
+      },
+      "mc": {
+        "id": "mc",
+        "name": "MeCab-ko",
+        "short": "",
+        "docs": 4189.014725010949,
+        "p95": 880.8,
+        "p50": 99.4,
+        "load": 8.531,
+        "first": 0.8636,
+        "rss": 79.90234375,
+        "peak": 86.77734375,
+        "mb": 112.191702,
+        "completed": 1208,
+        "runtime": "Python · C++",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 86.49404562965047,
+        "udCoarse": 81.95043008672096,
+        "udFine": 78.40595261130363,
+        "klue": 86.60755949603359,
+        "klueCoarse": 83.41110592627157,
+        "klueFine": 77.11930315756727,
+        "coarse": 82.68076800649627
+      },
+      "kiwi": {
+        "id": "kiwi",
+        "name": "Kiwi · kiwipiepy 0.26.0",
+        "short": "Kiwi · kiwipiepy",
+        "docs": 1767.4229422617454,
+        "p95": 2185.0,
+        "p50": 232.9,
+        "load": 891.5295,
+        "first": 635.1932,
+        "rss": 541.73046875,
+        "peak": 626.43359375,
+        "mb": 126.408683,
+        "completed": 1208,
+        "runtime": "Python · C++",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 88.76291212678647,
+        "udCoarse": 85.84441771614546,
+        "udFine": 83.57683599830197,
+        "klue": 87.73993382490109,
+        "klueCoarse": 86.93090887669243,
+        "klueFine": 83.26280547073667,
+        "coarse": 86.38766329641894
+      },
+      "spacy": {
+        "id": "spacy",
+        "name": "spaCy · ko_core_news_sm",
+        "short": "spaCy · ko_core_news_sm",
+        "docs": 372.3374137671327,
+        "p95": 7340.2,
+        "p50": 1819.9,
+        "load": 1082.7065,
+        "first": 3.0807,
+        "rss": 174.6015625,
+        "peak": 195.265625,
+        "mb": 24.787814,
+        "completed": 1208,
+        "runtime": "Python · spaCy",
+        "batch_docs": 414.39343452606033,
+        "source": "Phase 13",
+        "ud": 82.9931597528685,
+        "udCoarse": 80.82340394233599,
+        "udFine": null,
+        "klue": 71.01070154577883,
+        "klueCoarse": 64.46569818539007,
+        "klueFine": null,
+        "coarse": 72.64455106386302
+      },
+      "okt": {
+        "id": "okt",
+        "name": "Twitter / OKT",
+        "short": "Twitter / OKT",
+        "docs": 396.08945601670865,
+        "p95": 5631.6,
+        "p50": 538.7,
+        "load": 654.8712,
+        "first": 3166.4507,
+        "rss": 765.42578125,
+        "peak": 784.6796875,
+        "mb": 1.736895,
+        "completed": 1208,
+        "runtime": "Python · JVM",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 61.938227130455324,
+        "udCoarse": 56.27472981751609,
+        "udFine": null,
+        "klue": 62.43565874493484,
+        "klueCoarse": 57.52272478370387,
+        "klueFine": null,
+        "coarse": 56.89872730060998
+      },
+      "kkma": {
+        "id": "kkma",
+        "name": "Kkma · 꼬꼬마",
+        "short": "Kkma · 꼬꼬마",
+        "docs": 46.429459637135416,
+        "p95": 44003.2,
+        "p50": 4613.3,
+        "load": 390.6282,
+        "first": 5366.9074,
+        "rss": 1108.609375,
+        "peak": 1108.609375,
+        "mb": 7.722928,
+        "completed": 1204,
+        "runtime": "Python · JVM",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 89.14506810833731,
+        "udCoarse": 86.6133107188919,
+        "udFine": 82.54271125951838,
+        "klue": 85.53848535273403,
+        "klueCoarse": 81.14237065129059,
+        "klueFine": 76.83332688363453,
+        "coarse": 83.87784068509124
+      },
+      "garu": {
+        "id": "garu",
+        "name": "Garu 0.12.1",
+        "short": "Garu 0.12.1",
+        "docs": 424.8231928424044,
+        "p95": 6095.3,
+        "p50": 482.9,
+        "load": 33.3777,
+        "first": 1.3532,
+        "rss": 33.20703125,
+        "peak": 64.5,
+        "mb": 1.343482,
+        "completed": 1208,
+        "runtime": "Rust",
+        "batch_docs": null,
+        "source": "Phase 2B R1",
+        "ud": 90.50119755167213,
+        "udCoarse": 87.62884768916881,
+        "udFine": 85.68260445311807,
+        "klue": 91.28126323669927,
+        "klueCoarse": 90.02630101362334,
+        "klueFine": 87.84341538855561,
+        "coarse": 88.82757435139607
+      },
+      "fk_pipe": {
+        "id": "fk_pipe",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "docs": 2864.6982616641003,
+        "p95": 1462.9,
+        "p50": 121.0,
+        "load": 329.766,
+        "first": 0.4032,
+        "rss": 81.109375,
+        "peak": 87.62109375,
+        "mb": 52.653364,
+        "completed": 1208,
+        "runtime": "Python · Rust",
+        "batch_docs": null,
+        "source": "Phase 13",
+        "ud": 86.99213486114903,
+        "udCoarse": 82.40340323589251,
+        "udFine": 79.19569487136579,
+        "klue": 87.66820960528115,
+        "klueCoarse": 84.61944102654245,
+        "klueFine": 79.32657565281927,
+        "coarse": 83.51142213121747
+      },
+      "spacy_pipe": {
+        "id": "spacy_pipe",
+        "name": "spaCy · ko_core_news_sm",
+        "short": "spaCy · ko_core_news_sm",
+        "docs": 204.95873568149875,
+        "p95": 13249.6,
+        "p50": 3355.2,
+        "load": 946.7803,
+        "first": 4.8604,
+        "rss": 175.7265625,
+        "peak": 181.0234375,
+        "mb": 24.787814,
+        "completed": 1208,
+        "runtime": "Python · spaCy",
+        "batch_docs": 328.8332180783793,
+        "source": "Phase 13",
+        "ud": 82.9931597528685,
+        "udCoarse": 80.82340394233599,
+        "udFine": null,
+        "klue": 71.01070154577883,
+        "klueCoarse": 64.46569818539007,
+        "klueFine": null,
+        "coarse": 72.64455106386302
+      },
+      "spacy_lg": {
+        "id": "spacy_lg",
+        "name": "spaCy · ko_core_news_lg",
+        "short": "spaCy · ko_core_news_lg",
+        "runtime": "Python · spaCy",
+        "completed": 1208,
+        "docs": 288.00309975256766,
+        "p95": 9964.9,
+        "p50": 2223.3,
+        "load": 3050.7797,
+        "first": 3.2972,
+        "rss": 583.71875,
+        "peak": 606.38671875,
+        "mb": 265.145417,
+        "batch_docs": 393.50772197011594,
+        "ud": 89.88093613847428,
+        "udCoarse": 89.26060341455872,
+        "udFine": null,
+        "klue": 80.17470839114125,
+        "klueCoarse": 76.01253789630543,
+        "klueFine": null,
+        "coarse": 82.63657065543208
+      },
+      "spacy_lg_pipe": {
+        "id": "spacy_lg_pipe",
+        "name": "spaCy · ko_core_news_lg",
+        "short": "spaCy · ko_core_news_lg",
+        "runtime": "Python · spaCy",
+        "completed": 1208,
+        "docs": 125.15792770258523,
+        "p95": 23005.7,
+        "p50": 5285.8,
+        "load": 628.3092,
+        "first": 7.5444,
+        "rss": 599.11328125,
+        "peak": 921.1953125,
+        "mb": 265.145417,
+        "batch_docs": 257.0925459315094,
+        "ud": 89.88093613847428,
+        "udCoarse": 89.26060341455872,
+        "udFine": null,
+        "klue": 80.17470839114125,
+        "klueCoarse": 76.01253789630543,
+        "klueFine": null,
+        "coarse": 82.63657065543208
+      }
+    },
+    "views": [
+      [
+        "fk_rs",
+        "lindera",
+        "mc",
+        "kiwi",
+        "spacy",
+        "spacy_lg",
+        "okt",
+        "kkma",
+        "garu"
+      ],
+      [
+        "fk_py",
+        "mc",
+        "kiwi",
+        "spacy",
+        "spacy_lg",
+        "okt",
+        "kkma"
+      ],
+      [
+        "fk_rs",
+        "lindera",
+        "garu"
+      ],
+      [
+        "fk_pipe",
+        "spacy_pipe",
+        "spacy_lg_pipe"
+      ]
+    ],
+    "corpus": "8a6a27825e8d74eb06180ac0882c924100dadfd7cf4db5bd88a44cd6db59838a",
+    "documents": 1208,
+    "utf8": 216402,
+    "versions": {
+      "python": "3.12.6",
+      "mc": "1.3.7",
+      "spacy": "3.8.21",
+      "ko": "3.8.0",
+      "konlpy": "0.6.0",
+      "jvm": [
+        "1.8.0_441",
+        "64"
+      ]
+    }
+  },
+  "scaling": {
+    "Owned": {
+      "Full Frozen": [
+        [
+          1.0,
+          9.05,
+          175.1
+        ],
+        [
+          4.0,
+          33.72,
+          177.2
+        ],
+        [
+          8.0,
+          59.22,
+          181.5
+        ],
+        [
+          12.0,
+          67.44,
+          189.0
+        ]
+      ],
+      "Full Off": [
+        [
+          1.0,
+          7.77,
+          169.9
+        ],
+        [
+          4.0,
+          28.33,
+          169.6
+        ],
+        [
+          8.0,
+          51.61,
+          175.9
+        ],
+        [
+          12.0,
+          57.34,
+          183.0
+        ]
+      ],
+      "Compact Frozen": [
+        [
+          1.0,
+          9.9,
+          142.4
+        ],
+        [
+          4.0,
+          35.82,
+          144.7
+        ],
+        [
+          8.0,
+          64.39,
+          150.5
+        ],
+        [
+          12.0,
+          72.42,
+          158.1
+        ]
+      ]
+    },
+    "Packed": {
+      "Full Frozen": [
+        [
+          1.0,
+          10.77,
+          172.4
+        ],
+        [
+          4.0,
+          33.99,
+          173.0
+        ],
+        [
+          8.0,
+          50.81,
+          177.6
+        ],
+        [
+          12.0,
+          81.27,
+          181.7
+        ]
+      ],
+      "Full Off": [
+        [
+          1.0,
+          9.08,
+          166.4
+        ],
+        [
+          4.0,
+          33.16,
+          167.7
+        ],
+        [
+          8.0,
+          59.83,
+          172.0
+        ],
+        [
+          12.0,
+          66.08,
+          174.6
+        ]
+      ],
+      "Compact Frozen": [
+        [
+          1.0,
+          12.18,
+          139.0
+        ],
+        [
+          4.0,
+          46.24,
+          142.3
+        ],
+        [
+          8.0,
+          81.58,
+          145.4
+        ],
+        [
+          12.0,
+          91.85,
+          149.7
+        ]
+      ]
+    }
+  },
+  "corpora": [
+    [
+      "MIRACL",
+      7.52,
+      8.16,
+      4.18
+    ],
+    [
+      "PDF 블록",
+      8.43,
+      15.38,
+      6.09
+    ],
+    [
+      "PDF 페이지",
+      8.12,
+      10.49,
+      5.52
+    ],
+    [
+      "Tatoeba",
+      3.76,
+      4.27,
+      3.51
+    ],
+    [
+      "FiQA",
+      16.74,
+      27.51,
+      12.26
+    ],
+    [
+      "5a 고유 어절",
+      7.95,
+      12.34,
+      8.82
+    ],
+    [
+      "5b 무공백",
+      2.52,
+      2.75,
+      48.64
+    ],
+    [
+      "5c 혼합 장문",
+      7.81,
+      12.54,
+      7.09
+    ]
+  ],
+  "stress": {
+    "mb": 604.3622,
+    "slice": 200000.0,
+    "packedRegression": 15.08,
+    "baseline5A": 6.335
+  },
+  "ss2": {
+    "passages": 1486752.0,
+    "bm25": 0.45113,
+    "bmx": 0.45386,
+    "recall": 0.84311,
+    "build": 45.013,
+    "korean": 64.665,
+    "reopen": 0.862
+  },
+  "hon": {
+    "pages": 10840.0,
+    "ndcg": 0.52072,
+    "recall": 0.89539,
+    "p95": 0.4324,
+    "p99": 0.5526,
+    "visits": 9.09,
+    "brand": 0.0,
+    "brandTotal": 300.0,
+    "build": 1.37823
+  },
+  "nlp": {
+    "ner": 82.631692,
+    "uas": 88.989154,
+    "las": 86.477596,
+    "re": 47.38,
+    "before": 104.0,
+    "bTotal": 361.0,
+    "after": 0.0,
+    "aTotal": 232.0,
+    "space": 93.63,
+    "glued": 71.18,
+    "restored": 80.2,
+    "semantic": 5.6,
+    "sts": 0.63042,
+    "ocr": 649.0,
+    "damaged": 0.0,
+    "changed": 48.9,
+    "strategy": 0.6342
+  },
+  "models": [
+    [
+      "Open",
+      2.107,
+      0.465,
+      78.5677,
+      88.2424,
+      85.4685,
+      132894.0
+    ],
+    [
+      "Compact-v2",
+      11.011,
+      2.479,
+      81.462,
+      87.9045,
+      85.224,
+      63376.0
+    ],
+    [
+      "Full",
+      44.415,
+      9.721,
+      82.6317,
+      88.9892,
+      86.4776,
+      72572.0
+    ]
+  ],
+  "platform": {
+    "checks": 49.0,
+    "wheel": 20106.93,
+    "calls": 50000.0,
+    "win": 36.0,
+    "linux": 0.0,
+    "hashes": 6
+  },
+  "limits": {
+    "gsd": 535.0,
+    "total": 544.0,
+    "recall": 8.5,
+    "priorF1": 15.7,
+    "auroc": 0.5779,
+    "missingOpen": 39.27,
+    "missingFull": 72.43
+  },
+  "search": [
+    {
+      "split": "mean",
+      "rows": [
+        {
+          "id": "fk_rs",
+          "name": "Fastko v2",
+          "short": "Fastko v2",
+          "runtime": "Rust",
+          "ndcg": 0.828544159317568,
+          "recall": 0.9440948100546854,
+          "mrr": 0.8254157724925596,
+          "seconds": 6.948804900000001,
+          "docs": 2233.477586915701
+        },
+        {
+          "id": "lindera",
+          "name": "Lindera 6.2.0",
+          "short": "Lindera 6.2.0",
+          "runtime": "Rust",
+          "ndcg": 0.822063929308519,
+          "recall": 0.9425286477469478,
+          "mrr": 0.8205144787199079,
+          "seconds": 5.9396884,
+          "docs": 2612.931681736032
+        },
+        {
+          "id": "mc",
+          "name": "MeCab-ko",
+          "short": "",
+          "runtime": "Python · C++",
+          "ndcg": 0.8202061047232624,
+          "recall": 0.945185422130415,
+          "mrr": 0.817755060091525,
+          "seconds": 13.5487715,
+          "docs": 1145.4913089352788
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi · kiwipiepy 0.26.0",
+          "short": "Kiwi · kiwipiepy",
+          "runtime": "Python · C++",
+          "ndcg": 0.8108724758401834,
+          "recall": 0.9327414275549786,
+          "mrr": 0.8111784784574616,
+          "seconds": 96.6216183,
+          "docs": 160.6265789485333
+        },
+        {
+          "id": "okt",
+          "name": "Twitter / OKT",
+          "short": "Twitter / OKT",
+          "runtime": "Python · JVM",
+          "ndcg": 0.8044182459646376,
+          "recall": 0.9360555389906261,
+          "mrr": 0.7997086916621848,
+          "seconds": 204.2087149,
+          "docs": 76.00067415144387
+        },
+        {
+          "id": "spacy",
+          "name": "spaCy · ko_core_news_sm",
+          "short": "spaCy · ko_core_news_sm",
+          "runtime": "Python · spaCy",
+          "ndcg": 0.7186176089311646,
+          "recall": 0.8861036870572313,
+          "mrr": 0.7113613023741374,
+          "seconds": 308.55793930000004,
+          "docs": 50.29849510665305
+        },
+        {
+          "id": "kkma",
+          "name": "Kkma · 꼬꼬마",
+          "short": "Kkma · 꼬꼬마",
+          "runtime": "Python · JVM",
+          "ndcg": 0.8142026230242717,
+          "recall": 0.9425701760648489,
+          "mrr": 0.8127276057511069,
+          "seconds": 2879.225112599995,
+          "docs": 5.390339203448092
+        },
+        {
+          "id": "bi",
+          "name": "2-gram",
+          "short": "2-gram",
+          "runtime": "Rust",
+          "ndcg": 0.8022025334774029,
+          "recall": 0.9400597873450703,
+          "mrr": 0.7959147940664543,
+          "seconds": 0.4206611,
+          "docs": 36894.30755541693
+        }
+      ],
+      "documents": 15520,
+      "queries": 12207,
+      "answerable": 10374,
+      "qrels": 10927
+    },
+    {
+      "split": "klue-validation",
+      "rows": [
+        {
+          "id": "fk_rs",
+          "name": "Fastko v2",
+          "short": "Fastko v2",
+          "runtime": "Rust",
+          "ndcg": 0.9108491540144334,
+          "recall": 0.9905189620758483,
+          "mrr": 0.8924814062351492,
+          "docs": 1250.8487228879303,
+          "seconds": 4.2443182,
+          "ci": {
+            "ndcg": [
+              -0.0,
+              -0.0
+            ],
+            "recall": [
+              -0.0,
+              -0.0
+            ],
+            "mrr": [
+              -0.0,
+              -0.0
+            ]
+          }
+        },
+        {
+          "id": "lindera",
+          "name": "Lindera 6.2.0",
+          "short": "Lindera 6.2.0",
+          "runtime": "Rust",
+          "ndcg": 0.9018783538679347,
+          "recall": 0.9897704590818364,
+          "mrr": 0.8826164139974028,
+          "docs": 1408.4258192546906,
+          "seconds": 3.7694566,
+          "ci": {
+            "ndcg": [
+              0.00456412321324158,
+              0.013397367749955466
+            ],
+            "recall": [
+              -0.0014970059880239522,
+              0.0029940119760479044
+            ],
+            "mrr": [
+              0.004739803626873237,
+              0.014973334580838327
+            ]
+          }
+        },
+        {
+          "id": "mc",
+          "name": "MeCab-ko",
+          "short": "",
+          "runtime": "Python · C++",
+          "ndcg": 0.896900601149375,
+          "recall": 0.9927644710578842,
+          "mrr": 0.876161070715712,
+          "docs": 602.2657512091117,
+          "seconds": 8.8150455,
+          "ci": {
+            "ndcg": [
+              0.009382520240916629,
+              0.018556842895408873
+            ],
+            "recall": [
+              -0.004491017964071856,
+              -0.0
+            ],
+            "mrr": [
+              0.010936349028134205,
+              0.02181547619047619
+            ]
+          }
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi · kiwipiepy 0.26.0",
+          "short": "Kiwi · kiwipiepy",
+          "runtime": "Python · C++",
+          "ndcg": 0.8966883838840097,
+          "recall": 0.9872754491017964,
+          "mrr": 0.8766958147197677,
+          "docs": 90.23934036276208,
+          "seconds": 58.8324336,
+          "ci": {
+            "ndcg": [
+              0.009377282098859154,
+              0.01898967661981955
+            ],
+            "recall": [
+              0.0007485029940119761,
+              0.005988023952095809
+            ],
+            "mrr": [
+              0.010370706998701016,
+              0.021230047345784625
+            ]
+          }
+        },
+        {
+          "id": "okt",
+          "name": "Twitter / OKT",
+          "short": "Twitter / OKT",
+          "runtime": "Python · JVM",
+          "ndcg": 0.8902864304956928,
+          "recall": 0.9872754491017964,
+          "mrr": 0.8702978962709511,
+          "docs": 42.573926202662655,
+          "seconds": 124.7007376,
+          "ci": {
+            "ndcg": [
+              0.015106489650840986,
+              0.025963553432159142
+            ],
+            "recall": [
+              0.000249500998003992,
+              0.006487025948103792
+            ],
+            "mrr": [
+              0.015945190472230142,
+              0.02846010607752749
+            ]
+          }
+        },
+        {
+          "id": "spacy",
+          "name": "spaCy · ko_core_news_sm",
+          "short": "spaCy · ko_core_news_sm",
+          "runtime": "Python · spaCy",
+          "ndcg": 0.776131952859638,
+          "recall": 0.936127744510978,
+          "mrr": 0.750979390425499,
+          "docs": 28.95992270444439,
+          "seconds": 183.3223125,
+          "ci": {
+            "ndcg": [
+              0.1245617153391997,
+              0.1449038344363678
+            ],
+            "recall": [
+              0.046906187624750496,
+              0.06187624750499002
+            ],
+            "mrr": [
+              0.13060166868643666,
+              0.15230739661549916
+            ]
+          }
+        },
+        {
+          "id": "kkma",
+          "name": "Kkma · 꼬꼬마",
+          "short": "Kkma · 꼬꼬마",
+          "runtime": "Python · JVM",
+          "ndcg": 0.8895073925467507,
+          "recall": 0.9870259481037924,
+          "mrr": 0.8683230760700831,
+          "docs": 3.0016895457119337,
+          "seconds": 1768.6705833999977,
+          "ci": {
+            "ndcg": [
+              0.01607220422475605,
+              0.026614997797020225
+            ],
+            "recall": [
+              0.000499001996007984,
+              0.006736526946107785
+            ],
+            "mrr": [
+              0.01819425880382093,
+              0.030101401858980456
+            ]
+          }
+        },
+        {
+          "id": "bi",
+          "name": "2-gram",
+          "short": "2-gram",
+          "runtime": "Rust",
+          "ndcg": 0.8972307160546852,
+          "recall": 0.9910179640718563,
+          "mrr": 0.8774518423470526,
+          "docs": 22100.611274017607,
+          "seconds": 0.2402196,
+          "ci": {
+            "ndcg": [
+              0.007983601194198591,
+              0.019226044786664186
+            ],
+            "recall": [
+              -0.003493013972055888,
+              0.00249500998003992
+            ],
+            "mrr": [
+              0.00847430882283053,
+              0.0215896629360327
+            ]
+          }
+        }
+      ],
+      "documents": 5309,
+      "queries": 5841,
+      "answerable": 4008,
+      "qrels": 4008
+    },
+    {
+      "split": "korquad-validation",
+      "rows": [
+        {
+          "id": "fk_rs",
+          "name": "Fastko v2",
+          "short": "Fastko v2",
+          "runtime": "Rust",
+          "ndcg": 0.9562995509300253,
+          "recall": 0.9987876688604087,
+          "mrr": 0.9442388842155025,
+          "docs": 1774.5192346794292,
+          "seconds": 0.5409916,
+          "ci": {
+            "ndcg": [
+              -0.0,
+              -0.0
+            ],
+            "recall": [
+              -0.0,
+              -0.0
+            ],
+            "mrr": [
+              -0.0,
+              -0.0
+            ]
+          }
+        },
+        {
+          "id": "lindera",
+          "name": "Lindera 6.2.0",
+          "short": "Lindera 6.2.0",
+          "runtime": "Rust",
+          "ndcg": 0.9534735745468907,
+          "recall": 0.9984412885348112,
+          "mrr": 0.9406715792193783,
+          "docs": 2498.414417725001,
+          "seconds": 0.3842437,
+          "ci": {
+            "ndcg": [
+              0.0007654061119355012,
+              0.004950777610787283
+            ],
+            "recall": [
+              -0.0005195704883962591,
+              0.0013855213023900243
+            ],
+            "mrr": [
+              0.0009605215772950454,
+              0.006264740063558041
+            ]
+          }
+        },
+        {
+          "id": "mc",
+          "name": "MeCab-ko",
+          "short": "",
+          "runtime": "Python · C++",
+          "ndcg": 0.9534140219730061,
+          "recall": 0.9993072393488049,
+          "mrr": 0.9405358448655983,
+          "docs": 1015.5071109298713,
+          "seconds": 0.9453405,
+          "ci": {
+            "ndcg": [
+              0.0007045032939771934,
+              0.0051060939297424895
+            ],
+            "recall": [
+              -0.0013855213023900243,
+              0.00017319016279875303
+            ],
+            "mrr": [
+              0.0009156295874775266,
+              0.006515008439584124
+            ]
+          }
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi · kiwipiepy 0.26.0",
+          "short": "Kiwi · kiwipiepy",
+          "runtime": "Python · C++",
+          "ndcg": 0.9525171265810248,
+          "recall": 0.9980949082092138,
+          "mrr": 0.9399222568602535,
+          "docs": 167.1084334769787,
+          "seconds": 5.7447729,
+          "ci": {
+            "ndcg": [
+              0.0013092502688029654,
+              0.006211726366384203
+            ],
+            "recall": [
+              -0.00017319016279875303,
+              0.0017319016279875303
+            ],
+            "mrr": [
+              0.001302634002452153,
+              0.007231959014410521
+            ]
+          }
+        },
+        {
+          "id": "okt",
+          "name": "Twitter / OKT",
+          "short": "Twitter / OKT",
+          "runtime": "Python · JVM",
+          "ndcg": 0.951059580671217,
+          "recall": 0.9982680983720125,
+          "mrr": 0.9379873378747628,
+          "docs": 61.81809330591186,
+          "seconds": 15.529434,
+          "ci": {
+            "ndcg": [
+              0.0024635229212526637,
+              0.008004294929844114
+            ],
+            "recall": [
+              -0.0005195704883962591,
+              0.0015587114651887772
+            ],
+            "mrr": [
+              0.002791959440513303,
+              0.009712638345951473
+            ]
+          }
+        },
+        {
+          "id": "spacy",
+          "name": "spaCy · ko_core_news_sm",
+          "short": "spaCy · ko_core_news_sm",
+          "runtime": "Python · spaCy",
+          "ndcg": 0.891404635420337,
+          "recall": 0.9878766886040873,
+          "mrr": 0.8692933841357808,
+          "docs": 45.052535620998476,
+          "seconds": 21.3084566,
+          "ci": {
+            "ndcg": [
+              0.059204139470314644,
+              0.0706182965489172
+            ],
+            "recall": [
+              0.008139937651541392,
+              0.013855213023900243
+            ],
+            "mrr": [
+              0.06829036396050164,
+              0.08168341869134213
+            ]
+          }
+        },
+        {
+          "id": "kkma",
+          "name": "Kkma · 꼬꼬마",
+          "short": "Kkma · 꼬꼬마",
+          "runtime": "Python · JVM",
+          "ndcg": 0.946727235410889,
+          "recall": 0.9994804295116038,
+          "mrr": 0.9325548023157989,
+          "docs": 7.728609466395034,
+          "seconds": 124.2138064,
+          "ci": {
+            "ndcg": [
+              0.006831349563014908,
+              0.012365240471486245
+            ],
+            "recall": [
+              -0.0015587114651887772,
+              -0.0
+            ],
+            "mrr": [
+              0.008271813026099483,
+              0.015158142549249234
+            ]
+          }
+        },
+        {
+          "id": "bi",
+          "name": "2-gram",
+          "short": "2-gram",
+          "runtime": "Rust",
+          "ndcg": 0.9465342238411277,
+          "recall": 0.9991340491860062,
+          "mrr": 0.931295462417733,
+          "docs": 35926.799146738515,
+          "seconds": 0.026721,
+          "ci": {
+            "ndcg": [
+              0.006551452957374774,
+              0.012988729296030685
+            ],
+            "recall": [
+              -0.0010391409767925182,
+              0.00034638032559750607
+            ],
+            "mrr": [
+              0.008845067310494226,
+              0.0170480372468812
+            ]
+          }
+        }
+      ],
+      "documents": 960,
+      "queries": 5774,
+      "answerable": 5774,
+      "qrels": 5774
+    },
+    {
+      "split": "strategy-dev",
+      "rows": [
+        {
+          "id": "fk_rs",
+          "name": "Fastko v2",
+          "short": "Fastko v2",
+          "runtime": "Rust",
+          "ndcg": 0.6184837730082453,
+          "recall": 0.8429777992277994,
+          "mrr": 0.6395270270270269,
+          "docs": 4275.951445418111,
+          "seconds": 2.1634951,
+          "ci": {
+            "ndcg": [
+              -0.0,
+              -0.0
+            ],
+            "recall": [
+              -0.0,
+              -0.0
+            ],
+            "mrr": [
+              -0.0,
+              -0.0
+            ]
+          }
+        },
+        {
+          "id": "lindera",
+          "name": "Lindera 6.2.0",
+          "short": "Lindera 6.2.0",
+          "runtime": "Rust",
+          "ndcg": 0.6108398595107316,
+          "recall": 0.8393741956241957,
+          "mrr": 0.6382554429429428,
+          "docs": 5179.765755438124,
+          "seconds": 1.7859881,
+          "ci": {
+            "ndcg": [
+              -0.0049893536798597555,
+              0.019920171653103367
+            ],
+            "recall": [
+              -0.00760135135135135,
+              0.014641047297297297
+            ],
+            "mrr": [
+              -0.014167152643715144,
+              0.01678671975546976
+            ]
+          }
+        },
+        {
+          "id": "mc",
+          "name": "MeCab-ko",
+          "short": "",
+          "runtime": "Python · C++",
+          "ndcg": 0.6103036910474063,
+          "recall": 0.843484555984556,
+          "mrr": 0.6365682646932644,
+          "docs": 2441.937337158534,
+          "seconds": 3.7883855,
+          "ci": {
+            "ndcg": [
+              -0.006911213955067928,
+              0.022777172740461444
+            ],
+            "recall": [
+              -0.012809684684684682,
+              0.011965090090090091
+            ],
+            "mrr": [
+              -0.014712854595667084,
+              0.020218170179107677
+            ]
+          }
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi · kiwipiepy 0.26.0",
+          "short": "Kiwi · kiwipiepy",
+          "runtime": "Python · C++",
+          "ndcg": 0.5834119170555154,
+          "recall": 0.8128539253539254,
+          "mrr": 0.6169173637923636,
+          "docs": 288.6930818932991,
+          "seconds": 32.0444118,
+          "ci": {
+            "ndcg": [
+              0.01871583744892336,
+              0.05160863173871527
+            ],
+            "recall": [
+              0.014921171171171171,
+              0.046171171171171164
+            ],
+            "mrr": [
+              0.003055203641141193,
+              0.04221645752895753
+            ]
+          }
+        },
+        {
+          "id": "okt",
+          "name": "Twitter / OKT",
+          "short": "Twitter / OKT",
+          "runtime": "Python · JVM",
+          "ndcg": 0.571908726727003,
+          "recall": 0.8226230694980696,
+          "mrr": 0.5908408408408408,
+          "docs": 144.59535217332777,
+          "seconds": 63.9785433,
+          "ci": {
+            "ndcg": [
+              0.03018037816473804,
+              0.06302532442536832
+            ],
+            "recall": [
+              0.007601351351351352,
+              0.033672578828828834
+            ],
+            "mrr": [
+              0.027907315797940806,
+              0.07004073828292579
+            ]
+          }
+        },
+        {
+          "id": "spacy",
+          "name": "spaCy · ko_core_news_sm",
+          "short": "spaCy · ko_core_news_sm",
+          "runtime": "Python · spaCy",
+          "ndcg": 0.4883162385135184,
+          "recall": 0.7343066280566285,
+          "mrr": 0.5138111325611324,
+          "docs": 89.01425856392652,
+          "seconds": 103.9271702,
+          "ci": {
+            "ndcg": [
+              0.10500686939396668,
+              0.15561450639994473
+            ],
+            "recall": [
+              0.08614864864864864,
+              0.13274211711711714
+            ],
+            "mrr": [
+              0.09550147804054057,
+              0.15611352423852423
+            ]
+          }
+        },
+        {
+          "id": "kkma",
+          "name": "Kkma · 꼬꼬마",
+          "short": "Kkma · 꼬꼬마",
+          "runtime": "Python · JVM",
+          "ndcg": 0.6063732411151755,
+          "recall": 0.8412041505791507,
+          "mrr": 0.6373049388674389,
+          "docs": 9.379111889184209,
+          "seconds": 986.3407227999973,
+          "ci": {
+            "ndcg": [
+              -0.0036131464070436855,
+              0.027549303488296453
+            ],
+            "recall": [
+              -0.0105299831081081,
+              0.01444256756756757
+            ],
+            "mrr": [
+              -0.017118491259116252,
+              0.021013010778635776
+            ]
+          }
+        },
+        {
+          "id": "bi",
+          "name": "2-gram",
+          "short": "2-gram",
+          "runtime": "Rust",
+          "ndcg": 0.5628426605363956,
+          "recall": 0.8300273487773487,
+          "mrr": 0.5789970774345773,
+          "docs": 60180.65254796855,
+          "seconds": 0.1537205,
+          "ci": {
+            "ndcg": [
+              0.03398451961048823,
+              0.07702980800282681
+            ],
+            "recall": [
+              -0.002396537162162113,
+              0.028575450450450453
+            ],
+            "mrr": [
+              0.034082609395109396,
+              0.08685512521450023
+            ]
+          }
+        }
+      ],
+      "documents": 9251,
+      "queries": 592,
+      "answerable": 592,
+      "qrels": 1145
+    },
+    {
+      "split": "tydi-dev",
+      "rows": [
+        {
+          "id": "fk_rs",
+          "name": "Fastko v2",
+          "short": "Fastko v2",
+          "runtime": "Rust",
+          "ndcg": 0.3212030888372051,
+          "recall": 0.6848184818481848,
+          "mrr": 0.29223243752946726,
+          "docs": 7390.785410100762,
+          "seconds": 202.4312596,
+          "ci": {
+            "ndcg": [
+              -0.0,
+              -0.0
+            ],
+            "recall": [
+              -0.0,
+              -0.0
+            ],
+            "mrr": [
+              -0.0,
+              -0.0
+            ]
+          }
+        },
+        {
+          "id": "lindera",
+          "name": "Lindera 6.2.0",
+          "short": "Lindera 6.2.0",
+          "runtime": "Rust",
+          "ndcg": 0.3059714960203702,
+          "recall": 0.6716171617161716,
+          "mrr": 0.2760529624391011,
+          "docs": 7789.48994814197,
+          "seconds": 192.0698287,
+          "ci": {
+            "ndcg": [
+              0.0006684897412490276,
+              0.03006452768622989
+            ],
+            "recall": [
+              -0.019801980198019802,
+              0.04950495049504951
+            ],
+            "mrr": [
+              0.0013977945413589127,
+              0.031602002462150974
+            ]
+          }
+        },
+        {
+          "id": "mc",
+          "name": "MeCab-ko",
+          "short": "",
+          "runtime": "Python · C++",
+          "ndcg": 0.31607398920422863,
+          "recall": 0.6831683168316832,
+          "mrr": 0.28666771439048666,
+          "docs": 4123.030892847476,
+          "seconds": 362.8704317,
+          "ci": {
+            "ndcg": [
+              -0.01237164174322806,
+              0.022798683526895087
+            ],
+            "recall": [
+              -0.034653465346534656,
+              0.039603960396039604
+            ],
+            "mrr": [
+              -0.013071828016134946,
+              0.02492593902247368
+            ]
+          }
+        },
+        {
+          "id": "bi",
+          "name": "2-gram",
+          "short": "2-gram",
+          "runtime": "Rust",
+          "ndcg": 0.24383035047356263,
+          "recall": 0.594059405940594,
+          "mrr": 0.21898213630886898,
+          "docs": 124249.20993583425,
+          "seconds": 12.0413321,
+          "ci": {
+            "ndcg": [
+              0.053434213092999436,
+              0.10229702958103351
+            ],
+            "recall": [
+              0.037953795379537955,
+              0.14356435643564355
+            ],
+            "mrr": [
+              0.0494361281366232,
+              0.09872528026612185
+            ]
+          }
+        }
+      ],
+      "documents": 1496126,
+      "queries": 303,
+      "answerable": 303,
+      "qrels": 307
+    },
+    {
+      "split": "tydi-test",
+      "rows": [
+        {
+          "id": "fk_rs",
+          "name": "Fastko v2",
+          "short": "Fastko v2",
+          "runtime": "Rust",
+          "ndcg": 0.2845729316752016,
+          "recall": 0.6207442596991292,
+          "mrr": 0.26772141160502205,
+          "docs": 7390.785410100762,
+          "seconds": 202.4312596,
+          "ci": {
+            "ndcg": [
+              -0.0,
+              -0.0
+            ],
+            "recall": [
+              -0.0,
+              -0.0
+            ],
+            "mrr": [
+              -0.0,
+              -0.0
+            ]
+          }
+        },
+        {
+          "id": "lindera",
+          "name": "Lindera 6.2.0",
+          "short": "Lindera 6.2.0",
+          "runtime": "Rust",
+          "ndcg": 0.2770471252673937,
+          "recall": 0.6092636579572447,
+          "mrr": 0.26348735060136474,
+          "docs": 7789.48994814197,
+          "seconds": 192.0698287,
+          "ci": {
+            "ndcg": [
+              -0.005998905218206566,
+              0.021064220071394513
+            ],
+            "recall": [
+              -0.014657561361836755,
+              0.03879651623119557
+            ],
+            "mrr": [
+              -0.00963807355879802,
+              0.01793914715529917
+            ]
+          }
+        },
+        {
+          "id": "mc",
+          "name": "MeCab-ko",
+          "short": "",
+          "runtime": "Python · C++",
+          "ndcg": 0.27478359852459316,
+          "recall": 0.6148060174188441,
+          "mrr": 0.25654714775854914,
+          "docs": 4123.030892847476,
+          "seconds": 362.8704317,
+          "ci": {
+            "ndcg": [
+              -0.0035911784784238812,
+              0.022710581165633018
+            ],
+            "recall": [
+              -0.021377672209026127,
+              0.0332541567695962
+            ],
+            "mrr": [
+              -0.004371889492138896,
+              0.02630264298910379
+            ]
+          }
+        },
+        {
+          "id": "bi",
+          "name": "2-gram",
+          "short": "2-gram",
+          "runtime": "Rust",
+          "ndcg": 0.24424573991827583,
+          "recall": 0.5431512272367379,
+          "mrr": 0.23111921728311274,
+          "docs": 124249.20993583425,
+          "seconds": 12.0413321,
+          "ci": {
+            "ndcg": [
+              0.022073793312041002,
+              0.05882601702784684
+            ],
+            "recall": [
+              0.04156769596199525,
+              0.11559778305621536
+            ],
+            "mrr": [
+              0.016949275157410553,
+              0.05631631037212984
+            ]
+          }
+        }
+      ],
+      "documents": 1496126,
+      "queries": 421,
+      "answerable": 421,
+      "qrels": 492
+    }
+  ],
+  "upper": [
+    [
+      {
+        "id": "fk_rs",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "runtime": "Rust",
+        "docs": 3584.454992937907,
+        "p95": 546.9,
+        "rss": 55.2578125,
+        "mb": 48.065796,
+        "binding": 3911.891375226195,
+        "f1": 82.63169180187263
+      },
+      {
+        "id": "spacy",
+        "name": "spaCy · ko_core_news_sm",
+        "short": "spaCy · ko_core_news_sm",
+        "runtime": "Python · spaCy",
+        "docs": 174.35551228439198,
+        "p95": 9460.4,
+        "rss": 376.70703125,
+        "mb": 24.787814,
+        "f1": 38.954417472034095
+      },
+      {
+        "id": "spacy_lg",
+        "name": "spaCy · ko_core_news_lg",
+        "short": "spaCy · ko_core_news_lg",
+        "runtime": "Python · spaCy",
+        "docs": 145.60312460112024,
+        "p95": 12506.0,
+        "rss": 617.54296875,
+        "mb": 265.145417,
+        "f1": 42.813521572008476
+      }
+    ],
+    [
+      {
+        "id": "fk_rs",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "runtime": "Rust",
+        "docs": 9700.817099824319,
+        "p95": 254.4,
+        "rss": 51.0546875,
+        "mb": 49.00208,
+        "binding": 3991.8191658016062,
+        "uas": 88.98915362731152,
+        "las": 86.4775960170697,
+        "udUas": 51.67806528943101,
+        "udLas": null,
+        "udDocs": 11675.438135238024,
+        "udP95": 167.6,
+        "udRss": 51.1484375
+      },
+      {
+        "id": "spacy",
+        "name": "spaCy · ko_core_news_sm",
+        "short": "spaCy · ko_core_news_sm",
+        "runtime": "Python · spaCy",
+        "docs": 301.56943670960726,
+        "p95": 5302.0,
+        "rss": 367.75,
+        "mb": 24.787814,
+        "uas": 50.14669274537695,
+        "las": null,
+        "udUas": 74.44123246139745,
+        "udLas": 64.01678065289431,
+        "udDocs": 276.82561896065937,
+        "udP95": 5225.7,
+        "udRss": 354.1015625
+      },
+      {
+        "id": "spacy_lg",
+        "name": "spaCy · ko_core_news_lg",
+        "short": "spaCy · ko_core_news_lg",
+        "runtime": "Python · spaCy",
+        "docs": 219.92771877587484,
+        "p95": 9853.5,
+        "rss": 608.73828125,
+        "mb": 265.145417,
+        "uas": 65.17158605974396,
+        "las": null,
+        "udUas": 83.63886342804766,
+        "udLas": 78.04061200028202,
+        "udDocs": 298.7094901049902,
+        "udP95": 5255.1,
+        "udRss": 594.31640625
+      },
+      {
+        "id": "stanza",
+        "name": "Stanza · kaist",
+        "short": "Stanza · kaist",
+        "runtime": "Python · CPU",
+        "docs": 14.843248045996791,
+        "p95": 116685.9,
+        "rss": 677.7578125,
+        "mb": 229.909234,
+        "uas": 71.25266714082503,
+        "las": null,
+        "udUas": 87.54142283014878,
+        "udLas": 85.08778114644292,
+        "udDocs": 11.715013962406465,
+        "udP95": 127816.2,
+        "udRss": 662.3359375
+      }
+    ],
+    [
+      {
+        "id": "fk_rs",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "runtime": "Rust",
+        "docs": 281424.5711793097,
+        "p95": 9.8,
+        "rss": 7.03125,
+        "mb": 3.407896,
+        "binding": 90333.42065563997,
+        "dp": 93.6289312808426,
+        "nsmc": 85.27545677321444,
+        "recovery": 80.2015113350126,
+        "nsmcDocs": 538754.2063234659
+      },
+      {
+        "id": "kiwi",
+        "name": "Kiwi.space()",
+        "short": "Kiwi.space()",
+        "runtime": "Python · C++",
+        "docs": 1460.6055334602454,
+        "p95": 1435.1,
+        "rss": 572.7421875,
+        "mb": 126.408683,
+        "dp": 91.09237451513252,
+        "nsmc": 80.69971153401852,
+        "recovery": 77.1626797716268,
+        "nsmcDocs": 1904.571121151883
+      }
+    ]
+  ],
+  "phase14": {
+    "measured": "2026-12-18T12:41:38.184068+09:00",
+    "inputs": {
+      "ir/prepared/strategy/docs.jsonl": "e0370fccaaea9b5604c9c3bb4ff03d71deb7add271de37cba6201b2368a1d9ad",
+      "ir/prepared/strategy/ids.txt": "7d4f07aa2c24a0a4af0d6d204f77c4bbcd4c837b865a0e8479f44ced5f1b31f1",
+      "ir/prepared/klue/docs.jsonl": "aaf5e893ee07f6c4811c8c0d2b6777e8b255a2fb8e2f8077f7e8f20be3b81909",
+      "ir/prepared/klue/ids.txt": "eb51f9658d4962b60211ef1ea66f5310381a6b59dda4bccb23c86371e00b1c97",
+      "ir/prepared/korquad/docs.jsonl": "2df3e9716dc4daaea1e977f22a8df75d805c344a20188dbd1366f6f0422aa65f",
+      "ir/prepared/korquad/ids.txt": "f3e2818a74b96832d9540a53ca9733d0594ad1e1587a7e9e590f8944aeaffe65",
+      "ir/prepared/tydi/docs.jsonl": "ceb1ba261d2c6079272825c78aa0c1e74057f1c164f68ee3accb59000ff31fc2",
+      "ir/prepared/tydi/ids.txt": "a36dc011fed6406e68b119f036b997c2b717031c77d6da62bd63cecc0bc60ac8",
+      "ir/prepared/strategy/strategy-dev.jsonl": "89ec21258f40e9390a56e72db80c306f8a4fefbbcf3655e448d47caf41e7cfae",
+      "ir/prepared/klue/klue-validation.jsonl": "82758f242e3bf072337118e2925eb5daeb7dd58eeaffd67cc80a728a5fba975f",
+      "ir/prepared/korquad/korquad-validation.jsonl": "1a2a1493dc3b0db93d480cf2cc2f241d652d72c1614a8f97f2593ac2f78fffcc",
+      "ir/prepared/tydi/tydi-dev.jsonl": "5406026eec00627c8587d2ad771d602c1f802d370345d39f53fcb2caae6c903a",
+      "ir/prepared/tydi/tydi-test.jsonl": "c0fd537f8c281cd307d161fc55f03d97032c56075fb2bc9cf740eb9f84b4bcc3",
+      "open-dict-ccbysa4/Kaist/ko_kaist-ud-test.conllu": "b4134e421b74791df11d07da9fd19873ac2682c192214e81f47f9b2fa0b56892",
+      "klue-ner/validation.parquet": "db2129c2ae38fc9a7de630d902cd41f80ac6174f620a8318b4d80569e31b9f84",
+      "klue-dp-nli/dp/validation-00000-of-00001.parquet": "f43905816424723d15c63fe9ea724fb2c7dacfb88289b2b4e345f259d6119f1c",
+      "colloquial/nsmc.txt": "26c7ba8695c3a09667d4509312cf3b83362b09b3a247f5c900df2f3e2b373f95",
+      "colloquial/ner.txt": "5c28634834bcb0dfe6d93300bd672617f5e8a26d0d2773bac39c0d645747f4da",
+      "colloquial/dp.txt": "442d273b11bf0120889f828397e606d4354e8540ac76614880b031925c4aaa00"
+    },
+    "versions": {
+      "kiwipiepy": "0.26.0",
+      "konlpy": "0.6.0",
+      "spacy": "3.8.21",
+      "ko_core_news_lg": "3.8.0",
+      "ko_core_news_sm": "3.8.0",
+      "stanza": "1.15.1"
+    },
+    "costTrainingRows": 23935,
+    "overlap": [
+      0,
+      0
+    ]
+  },
+  "startup": {
+    "strict": {
+      "load": 283.0728,
+      "first": 0.1209
+    },
+    "trusted": {
+      "load": 0.068,
+      "first": 0.3948
+    },
+    "phase4A": {
+      "aboveNormal": 0.06585,
+      "normal": 0.08295
+    }
+  },
+  "warmup": {
+    "passages": 50000,
+    "test": 200000,
+    "mb": 99.74,
+    "seconds": 2.579
+  },
+  "forest": [
+    {
+      "split": "klue-validation",
+      "rank": 1,
+      "n": 8,
+      "runner": "lindera",
+      "score": 0.9108491540144334,
+      "second": 0.9018783538679347,
+      "delta": 0.008970800146498759,
+      "ci": [
+        0.00456412321324158,
+        0.013397367749955466
+      ]
+    },
+    {
+      "split": "korquad-validation",
+      "rank": 1,
+      "n": 8,
+      "runner": "lindera",
+      "score": 0.9562995509300253,
+      "second": 0.9534735745468907,
+      "delta": 0.002825976383134532,
+      "ci": [
+        0.0007654061119355012,
+        0.004950777610787283
+      ]
+    },
+    {
+      "split": "strategy-dev",
+      "rank": 1,
+      "n": 8,
+      "runner": "lindera",
+      "score": 0.6184837730082453,
+      "second": 0.6108398595107316,
+      "delta": 0.007643913497513699,
+      "ci": [
+        -0.0049893536798597555,
+        0.019920171653103367
+      ]
+    },
+    {
+      "split": "tydi-dev",
+      "rank": 1,
+      "n": 4,
+      "runner": "mc",
+      "score": 0.3212030888372051,
+      "second": 0.31607398920422863,
+      "delta": 0.005129099632976475,
+      "ci": [
+        -0.01237164174322806,
+        0.022798683526895087
+      ]
+    },
+    {
+      "split": "tydi-test",
+      "rank": 1,
+      "n": 4,
+      "runner": "lindera",
+      "score": 0.2845729316752016,
+      "second": 0.2770471252673937,
+      "delta": 0.007525806407807867,
+      "ci": [
+        -0.005998905218206566,
+        0.021064220071394513
+      ]
+    }
+  ],
+  "spacing": [
+    {
+      "task": "space_dp",
+      "n": 2000,
+      "python": {
+        "docs": 90333.42065563997,
+        "rss": 44.0546875,
+        "p95": 23.4,
+        "f1": 93.6289312808426
+      },
+      "rust": {
+        "docs": 281424.5711793097,
+        "rss": 7.03125,
+        "p95": 9.8,
+        "f1": 93.6289312808426
+      },
+      "kiwi": {
+        "docs": 1460.6055334602454,
+        "rss": 572.7421875,
+        "p95": 1435.1,
+        "f1": 91.09237451513252
+      }
+    },
+    {
+      "task": "space_nsmc",
+      "n": 50000,
+      "python": {
+        "docs": 85117.14758138773,
+        "rss": 66.35546875,
+        "p95": 21.5,
+        "f1": 85.27545677321444
+      },
+      "rust": {
+        "docs": 538754.2063234659,
+        "rss": 12.84765625,
+        "p95": 4.9,
+        "f1": 85.27545677321444
+      },
+      "kiwi": {
+        "docs": 1904.571121151883,
+        "rss": 584.01953125,
+        "p95": 1631.7,
+        "f1": 80.69971153401852
+      }
+    },
+    {
+      "task": "space_ner",
+      "n": 5000,
+      "python": {
+        "docs": 73381.4617880714,
+        "rss": 76.015625,
+        "p95": 22.1,
+        "f1": 80.2015113350126
+      },
+      "rust": {
+        "docs": 312812.8128128128,
+        "rss": 7.578125,
+        "p95": 6.7,
+        "f1": 80.2015113350126
+      },
+      "kiwi": {
+        "docs": 1214.8510191749656,
+        "rss": 601.92578125,
+        "p95": 1631.2,
+        "f1": 77.1626797716268
+      }
+    }
+  ]
+}
