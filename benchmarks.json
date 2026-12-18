@@ -63,6 +63,14 @@
     "ss": {
       "report": "fastko-v2-archive/reports/phase6b-ss2/PHASE6B-SS2-REPORT.md",
       "sha256": "0c57f5cb70ac1a4cf1ce4d55589cbc8bfb5aa84918357e8f7d6a5ba1d7cfee8b"
+    },
+    "13": {
+      "report": "fastko-v2-arena-bench/REPORT.md",
+      "sha256": "9219418bfc1352983d0130cafd89ed8f78bbc857ee256b0bb7166c2ef0c40226"
+    },
+    "13-data": {
+      "report": "fastko-v2-arena-bench/result.json",
+      "sha256": "e9df3aa1ede3ab0937462ed26e344deefef9e572cea013bde262c90dc2728bbc"
     }
   },
   "provenance": {
@@ -73,8 +81,9 @@
       ]
     },
     "arena": {
-      "2B": "15-22,32-39,75-82,88 · Windows R1 strict mmap where applicable, final RSS, consumed diagnostics",
-      "open-dict": "58-62 · dictionary Br MB only"
+      "13": "Windows x64 · CPU 12 · strict · 10 warmups · one pass · nearest rank · model MB",
+      "13-data": "engines + klue · aggregate values only",
+      "2B": "Lindera / Garu R1 · three process medians · identical SHA-256"
     },
     "scaling": {
       "6A": "26-43 · threads, median MB/s, maximum Peak WS MiB",
@@ -121,56 +130,284 @@
   },
   "missing": "null = 동일 조건 측정 없음",
   "cold": 0.06585,
-  "arena": [
-    [
-      "Fastko Full",
-      34424.0,
-      275.518,
-      55.355,
-      9.721,
-      1394.0
+  "arena": {
+    "rows": {
+      "fk_rs": {
+        "id": "fk_rs",
+        "name": "Fastko v2",
+        "short": "Fastko v2",
+        "docs": 35665.46502392952,
+        "p95": 102.3,
+        "p50": 11.5,
+        "load": 283.0728,
+        "first": 0.1209,
+        "rss": 48.1328125,
+        "peak": 64.48046875,
+        "mb": 44.414512,
+        "amb": 1394,
+        "astra": 184,
+        "completed": 1208,
+        "runtime": "Rust",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "fk_py": {
+        "id": "fk_py",
+        "name": "Fastko v2 (Python)",
+        "short": "Fastko v2 (Python)",
+        "docs": 16558.401949724415,
+        "p95": 202.3,
+        "p50": 26.6,
+        "load": 292.1766,
+        "first": 0.1697,
+        "rss": 66.1484375,
+        "peak": 81.40234375,
+        "mb": 44.414512,
+        "amb": 1394,
+        "astra": 184,
+        "completed": 1208,
+        "runtime": "Python · Rust",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "lindera": {
+        "id": "lindera",
+        "name": "Lindera 6.2.0",
+        "short": "Lindera 6.2.0",
+        "docs": 32376.649788640512,
+        "p95": 118.1,
+        "p50": 13.2,
+        "load": 76.2272,
+        "first": 0.6133,
+        "rss": 82.04296875,
+        "peak": 98.078125,
+        "mb": 85.610469,
+        "amb": 822,
+        "astra": 142,
+        "completed": 1208,
+        "runtime": "Rust",
+        "batch_docs": null,
+        "source": "Phase 2B R1"
+      },
+      "mc": {
+        "id": "mc",
+        "name": "MeCab-ko",
+        "short": "",
+        "docs": 4189.014725010949,
+        "p95": 880.8,
+        "p50": 99.4,
+        "load": 8.531,
+        "first": 0.8636,
+        "rss": 79.90234375,
+        "peak": 86.77734375,
+        "mb": 112.191702,
+        "amb": 1201,
+        "astra": 186,
+        "completed": 1208,
+        "runtime": "Python · C++",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "kiwi": {
+        "id": "kiwi",
+        "name": "Kiwi · kiwipiepy 0.26.0",
+        "short": "Kiwi · kiwipiepy",
+        "docs": 1767.4229422617454,
+        "p95": 2185.0,
+        "p50": 232.9,
+        "load": 891.5295,
+        "first": 635.1932,
+        "rss": 541.73046875,
+        "peak": 626.43359375,
+        "mb": 126.408683,
+        "amb": 1660,
+        "astra": 186,
+        "completed": 1208,
+        "runtime": "Python · C++",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "spacy": {
+        "id": "spacy",
+        "name": "spaCy · ko_core_news_sm",
+        "short": "spaCy · ko_core_news_sm",
+        "docs": 372.3374137671327,
+        "p95": 7340.2,
+        "p50": 1819.9,
+        "load": 1082.7065,
+        "first": 3.0807,
+        "rss": 174.6015625,
+        "peak": 195.265625,
+        "mb": 24.787814,
+        "amb": null,
+        "astra": null,
+        "completed": 1208,
+        "runtime": "Python · spaCy",
+        "batch_docs": 414.39343452606033,
+        "source": "Phase 13"
+      },
+      "okt": {
+        "id": "okt",
+        "name": "Twitter / OKT",
+        "short": "Twitter / OKT",
+        "docs": 396.08945601670865,
+        "p95": 5631.6,
+        "p50": 538.7,
+        "load": 654.8712,
+        "first": 3166.4507,
+        "rss": 765.42578125,
+        "peak": 784.6796875,
+        "mb": 1.736895,
+        "amb": null,
+        "astra": null,
+        "completed": 1208,
+        "runtime": "Python · JVM",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "kkma": {
+        "id": "kkma",
+        "name": "Kkma · 꼬꼬마",
+        "short": "Kkma · 꼬꼬마",
+        "docs": 46.429459637135416,
+        "p95": 44003.2,
+        "p50": 4613.3,
+        "load": 390.6282,
+        "first": 5366.9074,
+        "rss": 1108.609375,
+        "peak": 1108.609375,
+        "mb": 7.722928,
+        "amb": 1135,
+        "astra": 171,
+        "completed": 1204,
+        "runtime": "Python · JVM",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "garu": {
+        "id": "garu",
+        "name": "Garu 0.12.1",
+        "short": "Garu 0.12.1",
+        "docs": 424.8231928424044,
+        "p95": 6095.3,
+        "p50": 482.9,
+        "load": 33.3777,
+        "first": 1.3532,
+        "rss": 33.20703125,
+        "peak": 64.5,
+        "mb": 1.343482,
+        "amb": 1439,
+        "astra": 174,
+        "completed": 1208,
+        "runtime": "Rust",
+        "batch_docs": null,
+        "source": "Phase 2B R1"
+      },
+      "fk_pipe": {
+        "id": "fk_pipe",
+        "name": "Fastko v2 (Morph+NER+Dep)",
+        "short": "Fastko v2",
+        "docs": 2864.6982616641003,
+        "p95": 1462.9,
+        "p50": 121.0,
+        "load": 329.766,
+        "first": 0.4032,
+        "rss": 81.109375,
+        "peak": 87.62109375,
+        "mb": 52.653364,
+        "amb": null,
+        "astra": null,
+        "completed": 1208,
+        "runtime": "Python · Rust",
+        "batch_docs": null,
+        "source": "Phase 13"
+      },
+      "spacy_pipe": {
+        "id": "spacy_pipe",
+        "name": "spaCy ko_core_news_sm (Morph+NER+Dep)",
+        "short": "spaCy · ko_core_news_sm",
+        "docs": 204.95873568149875,
+        "p95": 13249.6,
+        "p50": 3355.2,
+        "load": 946.7803,
+        "first": 4.8604,
+        "rss": 175.7265625,
+        "peak": 181.0234375,
+        "mb": 24.787814,
+        "amb": null,
+        "astra": null,
+        "completed": 1208,
+        "runtime": "Python · spaCy",
+        "batch_docs": 328.8332180783793,
+        "source": "Phase 13"
+      }
+    },
+    "views": [
+      [
+        "fk_rs",
+        "lindera",
+        "mc",
+        "kiwi",
+        "spacy",
+        "okt",
+        "kkma",
+        "garu"
+      ],
+      [
+        "fk_py",
+        "mc",
+        "kiwi",
+        "spacy",
+        "okt",
+        "kkma"
+      ],
+      [
+        "fk_rs",
+        "lindera",
+        "garu"
+      ],
+      [
+        "fk_pipe",
+        "spacy_pipe"
+      ]
     ],
-    [
-      "Fastko Compact-v2",
-      37309.0,
-      66.269,
-      22.625,
-      2.479,
-      1323.0
-    ],
-    [
-      "Fastko Open",
-      null,
-      null,
-      null,
-      0.465,
-      null
-    ],
-    [
-      "Lindera 6.2.0",
-      32377.0,
-      76.227,
-      82.043,
-      null,
-      822.0
-    ],
-    [
-      "Garu 0.12.1",
-      425.0,
-      33.378,
-      33.207,
-      null,
-      1439.0
-    ],
-    [
-      "Seed v5.2",
-      21746.0,
-      23.861,
-      40.633,
-      null,
-      1393.0
-    ]
-  ],
+    "klue": {
+      "fk_pipe": {
+        "ner_tp": 11561,
+        "ner_pred": 13725,
+        "ner_gold": 14257,
+        "f1": 0.8263169180187263,
+        "heads": 20019,
+        "tokens": 22496,
+        "uas": 0.8898915362731152,
+        "las": 0.864775960170697
+      },
+      "spacy_pipe": {
+        "ner_tp": 5119,
+        "ner_pred": 12025,
+        "ner_gold": 14257,
+        "f1": 0.3895441747203409,
+        "heads": 11281,
+        "tokens": 22496,
+        "uas": 0.5014669274537695,
+        "las": null
+      }
+    },
+    "corpus": "8a6a27825e8d74eb06180ac0882c924100dadfd7cf4db5bd88a44cd6db59838a",
+    "documents": 1208,
+    "utf8": 216402,
+    "versions": {
+      "python": "3.12.6",
+      "mc": "1.3.7",
+      "spacy": "3.8.21",
+      "ko": "3.8.0",
+      "konlpy": "0.6.0",
+      "jvm": [
+        "1.8.0_441",
+        "64"
+      ]
+    }
+  },
   "scaling": {
     "Owned": {
       "Full Frozen": [
