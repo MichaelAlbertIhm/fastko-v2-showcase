@@ -8,10 +8,9 @@ body{margin:0;background:var(--tint);color:var(--ink);font:15px/1.65 Arial,"Malg
 .arenaBox .arena{margin:10px 0 18px}.arenaBox .arena button{border-radius:24px;padding:7px 15px;font-size:14px}
 .arenaBox .arena button[aria-pressed=true]{background:var(--blue);color:var(--paper)}
 .arenaMeta{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:15px}
-.arenaBox .scale{gap:2px;background:var(--tint);padding:3px;border-radius:10px}
-.arenaBox .scale button{border:none;background:transparent}.arenaBox .scale button[aria-pressed=true]{background:var(--paper);box-shadow:var(--shadow)}
 .arenaBox .plot text{font-variant-numeric:tabular-nums;font-weight:600;fill:var(--ink)}
 .arenaBox .plot .primaryRow text,.arenaBox .plot g[data-row] text:last-child{fill:var(--blue);font-weight:700}
 .arenaWarning{color:var(--orange);font-size:13px;margin:8px 0}
 .arenaBox td:nth-child(n+3),.arenaBox th:nth-child(n+3){text-align:right}
 @media(max-width:760px){.arenaBox .arena{display:grid;grid-template-columns:1fr 1fr;gap:5px}.arenaBox .arena button{font-size:12px;line-height:1.45;padding:8px 4px;border-radius:9px}.arenaMeta{font-size:12px}.arenaBox .plot text{font-size:11px}.arenaBox select{font-size:14px;max-width:100%}}
+.arenaBox .scroll{margin-bottom:15px}.arenaBox .note{line-height:1.85}.arenaBox .arenaMeta{gap:8px}.arenaBox+.scores,.arenaBox+h3{margin-top:36px}.arenaBox td:first-child{font-weight:600}.arenaBox .plot{margin:12px 0 18px}
