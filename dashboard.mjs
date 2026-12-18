@@ -41,12 +41,12 @@ const keys=['docs','p95','load','rss','mb','amb'];
 const metrics=['처리량 · docs/s','문서당 p95 지연 · µs','초기 로드 · ms','메모리 RSS · MiB','패키지/모델 크기 · MB','중의성 · /2048'];
 const fmt=(x,n=2)=>x==null?'—':x.toLocaleString('en-US',{maximumFractionDigits:n});
 const controls=(key,labels,active)=>'<div class="pills '+key+'">'+labels.map((s,i)=>'<button data-'+key+'="'+i+'" aria-pressed="'+(i===active)+'">'+s+'</button>').join('')+'</div>';
-function arenaPlot(w,rows,key,log,unit){
+function arenaPlot(w,rows,key,unit){
  const mobile=w<720,left=mobile?1:292,right=mobile?1:182,width=w-left-right,step=mobile?49:43;
- const values=rows.map(r=>r[key]).filter(v=>v!=null),max=Math.max(...values),min=Math.min(...values)/10,ref=rows[0][key];
+ const values=rows.map(r=>r[key]).filter(v=>v!=null),max=Math.max(...values),ref=rows[0][key];
  const badge=v=>v==null?'':(key==='docs'?ref/v:v/ref).toFixed(2)+'×';
  const content=rows.map((r,i)=>{
-  const v=r[key],y=i*step+(mobile?29:12),accent=i===0?'var(--blue)':'var(--green)',size=v==null?0:width*(log?Math.log(v/min)/Math.log(max/min):v/max);
+  const v=r[key],y=i*step+(mobile?29:12),accent=i===0?'var(--blue)':'var(--green)',size=v==null?0:width*(v/max);
   const name=mobile?(r.short||r.name):r.name,ty=mobile?y-10:y+13;
   const tip=r.name+' · '+r.runtime+' · '+(v==null?'비교 제외':num(v)+' '+unit+(key==='docs'?' · Fastko 처리량 ÷ 이 엔진 ':' · 이 엔진 ÷ Fastko ')+badge(v));
   return group(tip,'<g data-row="'+r.id+'" class="'+(!i?'primaryRow':'peerRow')+'">'+label(1,ty,name)+
@@ -57,13 +57,13 @@ function arenaPlot(w,rows,key,log,unit){
  }).join('');
  return svg(w,step*rows.length,content,unit);
 }
-function arenaBody(a,w,view,metric,scale){
+function arenaBody(a,w,view,metric){
  const rows=a.views[view].map(id=>a.rows[id]),pipeline=view===3,key=keys[metric],opts=pipeline?metrics.slice(0,5):metrics;
  const hasK=rows.some(r=>r.id==='kkma'),hasR=rows.some(r=>r.id==='garu');
  const direction=metric===0||metric===5?'높을수록 좋음':'낮을수록 좋음';
  let body='<div class="arenaBox">'+title(view===0?'외부 대표 엔진 비교':arenaViews[view],btn(opts,metric))+controls('arena',arenaViews,view)+
-  '<div class="row arenaMeta"><span>'+direction+(metric===0?' · Fastko 처리량 ÷ 각 엔진':' · 각 엔진 값 ÷ Fastko 값')+(scale?' · 로그축 시작값은 최솟값의 1/10':'')+'</span>'+controls('scale',['선형','로그 스케일'],scale)+'</div>'+
-  arenaPlot(w,rows,key,scale,opts[metric].split(' · ')[1]);
+  '<div class="row arenaMeta"><span>'+direction+(metric===0?' · Fastko 처리량 ÷ 각 엔진':' · 각 엔진 값 ÷ Fastko 값')+'</span></div>'+
+  arenaPlot(w,rows,key,opts[metric].split(' · ')[1]);
  if(hasK)body+='<p class="arenaWarning">꼬꼬마는 1,208건 중 '+fmt(a.rows.kkma.completed)+'건을 완료했습니다. 예외 3건과 10초 제한 1건은 처리 시간에 포함했고 p95에서는 제외했습니다.</p>';
  if(metric===4)body+=hint('설치된 사전·모델 파일 합계입니다. JVM은 분석기별 JAR만, spaCy는 한국어 모델 패키지만 셌습니다. 런타임과 공유 의존성은 제외했습니다.');
  if(metric===5)body+=hint('기존 참조 형태소열과의 일치 건수입니다. OKT와 spaCy는 태그 체계가 달라 제외했습니다. 전체 형태소 정확도로 해석할 수 없습니다.');
@@ -84,7 +84,7 @@ function arenaBody(a,w,view,metric,scale){
 
 
 export function dashboard(d,tabs){
- let view=0,scale=1,tab=0,metric=0,off=new Set();const chart=$('chart'),tip=document.createElement('div');tip.hidden=true;tip.className='tip';document.body.append(tip);
+ let view=0,tab=0,metric=0,off=new Set();const chart=$('chart'),tip=document.createElement('div');tip.hidden=true;tip.className='tip';document.body.append(tip);
  function show(e){
   const el=e.target.closest('[data-tip]');tip.hidden=!el;if(!el)return;
   const box=el.getBoundingClientRect();tip.textContent=el.dataset.tip;
@@ -97,7 +97,7 @@ export function dashboard(d,tabs){
   const w=Math.max(210,chart.clientWidth),h=d.hon,s=d.ss2,n=d.nlp,p=d.platform;
   let body='',source='';
   if(tab===0){
-   body=arenaBody(d.arena,w,view,metric,scale);
+   body=arenaBody(d.arena,w,view,metric);
    source='Phase 13'+(view===0||view===2?' · Phase 2B R1':'');
   }else if(tab===1){
    const mode=['Owned','Packed'][metric],data=d.scaling[mode],keys=Object.keys(data);
@@ -116,10 +116,10 @@ export function dashboard(d,tabs){
    source='11B · Dist';
   }
   chart.innerHTML=body+'<p class="source">출처 · '+source+' &nbsp; / &nbsp; <a href="./benchmarks.json">원자료 위치와 SHA-256</a></p>';
-  chart.querySelectorAll('[data-arena],[data-scale]').forEach(b=>b.onclick=()=>{
-   const key=b.hasAttribute('data-arena')?'arena':'scale',value=+b.dataset[key];
-   if(key==='arena'){view=value;if(view===3&&metric===5)metric=0}else scale=value;
-   draw();chart.querySelector('[data-'+key+'="'+value+'"]').focus({preventScroll:true});
+  chart.querySelectorAll('[data-arena]').forEach(b=>b.onclick=()=>{
+   const value=+b.dataset.arena;
+   view=value;if(view===3&&metric===5)metric=0;
+   draw();chart.querySelector('[data-arena="'+value+'"]').focus({preventScroll:true});
   });
   if($('metric'))$('metric').onchange=e=>{metric=+e.target.value;off.clear();draw();$('metric').focus({preventScroll:true})};
   chart.querySelectorAll('[data-series]').forEach(b=>b.onclick=()=>{const i=+b.dataset.series;off.has(i)?off.delete(i):off.add(i);draw()});
